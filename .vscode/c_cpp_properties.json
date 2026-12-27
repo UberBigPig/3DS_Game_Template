@@ -1,0 +1,21 @@
+{
+    "configurations": [
+        {
+            "name": "3DS DevkitPro",
+            "includePath": [
+                "${workspaceFolder}/include/**",
+                "${workspaceFolder}/build",
+                "C:/devkitPro/libctru/include/**",
+                "C:/devkitPro/devkitARM/arm-none-eabi/include/**"
+            ],
+            "defines": [
+                "__3DS__"
+            ],
+            "compilerPath": "C:/devkitPro/devkitARM/bin/arm-none-eabi-g++.exe",
+            "cStandard": "c17",
+            "cppStandard": "gnu++11",
+            "intelliSenseMode": "windows-gcc-arm"
+        }
+    ],
+    "version": 4
+}
