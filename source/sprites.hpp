@@ -3,8 +3,6 @@
 
 //to load sprites for a character, load their sprite sheet and then load their sprite from it
 
-
-
 //sprite sheets
 
 

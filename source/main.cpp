@@ -3,7 +3,7 @@
 #include <3ds.h>
 #include <citro2d.h>
 
-#include <sprites.hpp>
+#include "sprites.hpp"
 
 int main(int argc, char* argv[])
 {
@@ -22,8 +22,8 @@ int main(int argc, char* argv[])
 	u32 clrWhite = C2D_Color32(0, 0, 0, 0);
 
 	//load sprites
-	initSpriteSheets();
-	initSprites();
+	//initSpriteSheets();
+	//initSprites();
 
 	// Main loop
 	while (aptMainLoop())
@@ -32,7 +32,6 @@ int main(int argc, char* argv[])
 
 		//event handling
 		hidScanInput(); //scan all inputs
-		checkInputs(); //check individual buttons
 
 		//game logic
 
